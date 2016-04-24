@@ -1,5 +1,5 @@
 
 
-[Links](Links.md)  
-[Career](Career.md)  
-[Motivational](Motivational.md)  
+[Links](Links)  
+[Career](Career)  
+[Motivational](Motivational)  

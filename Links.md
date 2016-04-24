@@ -66,13 +66,13 @@ TODO: Create sub-pages of these.
   
 - MS Visual Studio  
 - Eclipse  
-- [IntelliJ](Intellij.md)  
+- [IntelliJ](Intellij)  
 
 
 ## Career etc.
 
 
-- [Career](Career.md)
+- [Career](Career)
 
 
 
@@ -83,7 +83,7 @@ TODO: Create sub-pages of these.
 All sorts of profound statements, rules of life and
 advises are piled up here:
 
-- [Motivational](Motivational.md)
+- [Motivational](Motivational)
 
 
 ## Fun.
