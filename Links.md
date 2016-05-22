@@ -5,27 +5,41 @@ TODO: Create sub-pages of these.
 
 ### Virtualization, clustering, and provisioning
 
-- Vagrant  
+- [Vagrant](Vagrant)  
 - Ansible  
 - rake  
 - bundler  
+- Docker
+- AWS
+- Fabric
+- Otto
 
 ### Programming languages
 
-- C++  
-- Erlang/OTP  
+- C++
+  - STL
+  - Boost   
+- [Erlang/OTP][Erlang]  
+  - Kerl
+  - emake
+  - Jiffy
+  - Meck
+  - Rebar
+  - CT
+  - MochiWeb
 - Perl  
 - Assembler  
 - Ruby  
 - ML  
 - Racket  
 - Go  
-- Scala  
+- [Scala](Scala)  
 - Java  
 - Matlab  
 - Simulink
 - PostScript
-
+- Elixir
+- Lua
 
 ### Data formats
 
@@ -36,14 +50,18 @@ TODO: Create sub-pages of these.
 - JavaScript  
 - HTML  
 - UTF-8  
+- Jiffy (JSON converting)
 
 ### Databases
 
-- MySQL
+- [MySQL](MySQL)
+- PostGRE
+- MongoDB
+- Riak
 
 ### Version control systems  
 
-- Git  
+- [Git](Git)  
   - gitk  
 - SVN  
 
@@ -57,17 +75,64 @@ TODO: Create sub-pages of these.
 - SunOS  
 - Windows  
 - Symbian OS  
+
+### Web Frameworks
+
+- MochiWeb
   
 ### Micorcontrollers
 
 - Arduino  
+- 
   
-### IDEs
+### IDEs and editors
   
 - MS Visual Studio  
 - Eclipse  
 - [IntelliJ](Intellij)  
+- vi
+- emacs
 
+### Networking
+
+- Cisco
+  - Switches
+  - Routers
+  - Firewalls
+  - Load balancers
+- [HAProxy](HAProxy)
+- DNS
+  - BIND
+
+### Testing Frameworks
+
+- Tsung
+- Graphite
+- Meck
+- Common Test (CT)
+
+
+### Message brokers
+
+- RabbitMQ
+
+### Conferencing systems and protocols
+
+- Slack
+- ICQ
+- XMPP
+  - Ejabberd
+  - Mongoose
+- BOSH
+
+
+### Process Management
+
+- Scrum
+- Kanban
+- Jira
+- Jenkins
+- Redmine
 
 ## Career etc.
 
